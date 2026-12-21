@@ -4,29 +4,5 @@
 
 # Do Not Let the Goose Win
 
-A one-line excuse text entry for
-`u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403`.
-
-Entry text (117 characters, limit 200):
-
-> Please, snooze: I was mid-argument with a goose in my dream and I am finally winning; do not let the goose have this.
-
-## Usage
-
-```sh
-python3 main.py --output /path/to/output-dir
-# or
-python3 main.py --output /path/to/entry.txt
-```
-
-- `--output` ending in `.txt` is treated as the output file; otherwise it
-  is treated as a directory and `entry.txt` is written inside it.
-- Without `--output`, falls back to `$MAKEFUN_OUTPUT_DIR/entry.txt`,
-  then `/output/entry.txt`.
-- `--input` is accepted for interface compatibility and unused.
-- The entry length is validated against the 200-character limit.
-- Output is written with a plain write and chmod 644.
-
-## License
-
-MIT — see `LICENSE`.
+A one-line excuse for hitting snooze, written by `main.py` to the requested output file.
+Run with `--output <file.txt>` or `--output <dir>`; falls back to `MAKEFUN_OUTPUT_DIR`, then `/output/entry.txt`.
